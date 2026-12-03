@@ -139,6 +139,6 @@ Contributions and suggestions are welcome!
 
 ---
 
-**Contact:** [fahrudeen001@gmail.com](mailto:fahrudeen001@gmail.com)
+**Contact:** [Open a GitHub issue](https://github.com/Fahrudeen/GraphRAG/issues) for project-related questions.
 
 
